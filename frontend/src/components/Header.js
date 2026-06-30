@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSelector, useDispatch } from 'react-redux';
 import { logout } from '../features/authSlice';
-import { FaHome, FaUser, FaSignOut } from 'react-icons/fa';
+import { FaHome, FaUser, FaSignOutAlt } from 'react-icons/fa';
 
 function Header() {
   const { user } = useSelector(state => state.auth);
@@ -27,7 +27,7 @@ function Header() {
                   <FaUser /> {user.name}
                 </Link>
                 <button onClick={() => dispatch(logout())} className="flex items-center gap-2 text-red-600">
-                  <FaSignOut /> Logout
+                  <FaSignOutAlt /> Logout
                 </button>
               </>
             ) : (
